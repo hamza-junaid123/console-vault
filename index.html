@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Console Vault — Interactive Gaming Console Encyclopedia</title>
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="#/library" data-nav>
+        <span class="logo-mark">▚</span>
+        <span class="logo-text">Console<span class="logo-accent">Vault</span></span>
+      </a>
+      <nav class="mainnav">
+        <a href="#/library" data-nav data-route="library">Library</a>
+        <a href="#/compare" data-nav data-route="compare">Compare</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="app">
+    <!-- Views are rendered here by js/app.js -->
+  </main>
+
+  <footer class="footer">
+    <p>Console Vault — hardware specs compiled from manufacturer figures &amp; published technical analysis. Built with vanilla JS + Three.js.</p>
+  </footer>
+
+  <!-- Three.js global build (r128) — no modules, runs from file:// -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/data.js?v=2"></script>
+  <script src="js/viewer3d.js?v=2"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
